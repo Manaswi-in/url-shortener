@@ -49,5 +49,24 @@
         res.status(401).json('Invalid long url');
     }
  });
+
+        //Click counter and redirect to original URL
+        router.get('/stats/:code', async (req, res) => {
+  try {
+    const url = await Url.findOne({ urlCode: req.params.code });
+    if (!url) return res.status(404).json('No url found');
+
+    return res.json({
+      urlCode: url.urlCode,
+      longUrl: url.longUrl,
+      clicks: url.clicks,
+      createdAt: url.date
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json('Server error');
+  }
+});
+
  
  module.exports = router;

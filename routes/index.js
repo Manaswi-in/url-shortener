@@ -7,7 +7,10 @@ const Url = require('../models/Url');
 //@desc     Redorect to long/original URL
 router.get('/:code', async (req, res) => {
     try {
-        const url = await Url.findOne({ urlCode: req.params.code });
+    const url = await Url.findOneAndUpdate(
+      { urlCode: req.params.code },
+      { $inc: { clicks: 1 } }
+    );
 
         if(url) {
             return res.redirect(url.longUrl);
