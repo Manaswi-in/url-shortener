@@ -1,0 +1,4 @@
+{
+  "mongoURI": "mongodb+srv://<username>:<password>@<cluster>.mongodb.net/",
+  "baseUrl": "http://localhost:5000"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "docker-workshop",
+  "version": "1.0.0",
+  "description": "Workshop Codespaces",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index",
+    "dev" : "nodemon index"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manaswi-in/docker-workshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Manaswi-in/docker-workshop/issues"
+  },
+  "homepage": "https://github.com/Manaswi-in/docker-workshop#readme",
+  "dependencies": {
+    "config": "^5.0.1",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "shortid": "^2.2.17",
+    "valid-url": "^1.0.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
