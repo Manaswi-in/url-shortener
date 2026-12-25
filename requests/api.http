@@ -1,3 +1,4 @@
+# @name shorten
 POST http://localhost:5000/api/url/shorten
 Content-Type: application/json
 
@@ -6,4 +7,4 @@ Content-Type: application/json
 }
 
 ###
-GET http://localhost:5000/api/url/stats/e8HM7rjsO
+GET http://localhost:5000/api/url/stats/{{shorten.response.body.urlCode}}
