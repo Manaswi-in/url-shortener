@@ -1,11 +1,15 @@
 //express server
 const express = require('express');
 const connectDB = require('./config/db');
+const { connectRedis } = require('./config/redis');
 
 const app = express();
 
 //connect to the database
 connectDB();
+
+//connect to Redis
+connectRedis();
 
 //accept json data into our API
 app.use(express.json({ extended: false}));
