@@ -1,7 +1,7 @@
 {
-  "name": "docker-workshop",
+  "name": "url-shortener",
   "version": "1.0.0",
-  "description": "Workshop Codespaces",
+  "description": "URL shortener with Node.js, Express and MongoDB",
   "main": "index.js",
   "scripts": {
     "start": "node index",
