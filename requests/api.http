@@ -16,3 +16,6 @@ Content-Type: application/json
 {
     "longUrl": "https://www.python.org"
 }
+
+###
+GET https://url-shortener-8vb6.onrender.com/api/url/stats/_6RrkMZpL
